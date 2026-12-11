@@ -1,0 +1,82 @@
+[
+  {
+    "id": "industrial-commercial",
+    "title": "Industrial & Commercial Waste Management",
+    "shortTitle": "Industrial & Commercial",
+    "icon": "Factory",
+    "imageAlt": "Commercial waste roll-off truck and fleet lined up at a Dubai logistics hub",
+    "pageImage": "/images/service1.jpg",
+    "pageImagePlaceholder": "Replace with Industrial & Commercial Container / Skip Photo (e.g. /images/service-industrial.jpg)",
+    "description": "As a leader in the solid waste services sector, we collect bulk waste and non-hazardous materials — including recyclables and organics — on a scheduled or call-in basis.",
+    "pageDescription": "We offer a full range of services to our industrial & commercial customers including compaction, specialized containers, hauling and recycling. We meet these needs with our own special combination of equipment and 24-hour a day service. We provide exactly the right kind of containers & Skips to our Customers (Factories, Workshops, Shopping Malls, Hotels & Landscaping Companies).",
+    "highlights": [
+      "Compaction, specialized containers, hauling & recycling",
+      "24-hour a day scheduled & call-in service",
+      "Containers & skips for factories, workshops, malls, hotels & landscaping"
+    ]
+  },
+  {
+    "id": "construction-demolition",
+    "title": "Construction & Demolition Waste Management",
+    "shortTitle": "Construction & Demolition",
+    "icon": "HardHat",
+    "imageAlt": "Hydraulic skip loader truck handling an industrial construction waste container",
+    "pageImage": "/images/service2.jpg",
+    "pageImagePlaceholder": "Replace with Construction & Demolition Skip Photo (e.g. /images/service-construction.jpg)",
+    "description": "Traditionally one of the biggest contributors to landfill, we make the most of construction and demolition waste to ensure as much of it is recycled and repurposed as possible.",
+    "pageDescription": "Traditionally one of the biggest contributors to landfill, we make the most of construction and demolition waste to ensure as much of it is recycled and repurposed as possible.",
+    "highlights": [
+      "Site skip & container placement",
+      "Recovery, sorting & repurposing focus",
+      "Compliant haulage for project sites"
+    ]
+  },
+  {
+    "id": "hazardous-pharmaceutical",
+    "title": "Hazardous & Pharmaceutical Waste Management",
+    "shortTitle": "Hazardous & Pharmaceutical",
+    "icon": "ShieldAlert",
+    "imageAlt": "Enclosed specialized box vehicle for hazardous and pharmaceutical waste transportation",
+    "pageImage": "/images/service3.jpg",
+    "pageImagePlaceholder": "Replace with Hazardous & Pharmaceutical Transport Photo (e.g. /images/service-hazardous.jpg)",
+    "description": "Medication disposal is an alarming issue today and gaining more and more awareness from the healthcare professionals as well as consumers. We collect Hazardous & Pharmaceutical Waste and treat it in best way.",
+    "pageDescription": "Hazardous & Pharmaceutical wastes are wastes that are dangerous or potentially harmful to our health or the environment. It is disposed at Dubai Municipality approved disposal site. Providing cost effective solutions for the collection and authorized disposal of drummed and packaged 'Hazardous & Pharmaceutical Wastes'.",
+    "highlights": [
+      "Disposed at Dubai Municipality approved disposal site",
+      "Drummed & packaged hazardous waste collection",
+      "Cost-effective & authorized pharmaceutical disposal"
+    ]
+  },
+  {
+    "id": "medical-waste",
+    "title": "Medical Waste Management",
+    "shortTitle": "Medical Waste",
+    "icon": "HeartPulse",
+    "imageAlt": "Enclosed healthcare waste transportation vehicle parked at a clinical loading bay",
+    "pageImage": "/images/service4.jpg",
+    "pageImagePlaceholder": "Replace with Medical Waste Vehicle & Sharp Containers Photo (e.g. /images/service-medical.jpg)",
+    "description": "Medical waste is all waste material generated at Health care facilities, such as Hospitals, Clinics, Dental practices, and veterinary Hospitals/Clinics, as well as Medical Research facilities and Laboratories.",
+    "pageDescription": "Medical waste is all waste material generated at Health care facilities, such as Hospitals, Clinics, Dental practices, and veterinary Hospitals/Clinics, as well as Medical Research facilities and Laboratories. We provide all necessary Sharp Containers, Trolleys/Buckets & Plastic Bags then pick them up and safely treat and dispose at Medical Wastes treatment Plant.",
+    "highlights": [
+      "Hospitals, clinics, dental, veterinary & laboratories",
+      "Sharp containers, trolleys/buckets & plastic bags supplied",
+      "Safe pickup & treatment at Medical Wastes treatment plant"
+    ]
+  },
+  {
+    "id": "residential-waste",
+    "title": "Residential Waste Management",
+    "shortTitle": "Residential Waste",
+    "icon": "Building2",
+    "imageAlt": "Modern rear-loading waste collection truck operating in a clean urban residential zone",
+    "pageImage": "/images/service5.jpg",
+    "pageImagePlaceholder": "Replace with Residential Skip & Bins Photo (e.g. /images/service-residential.jpg)",
+    "description": "Wastes Generated by the normal activities of Staff Accommodations & Residential complexes. Professional uniformed and trained drivers operate with efficiency, practicality and the courtesy expected by Camp Boss & Residential Security Staff.",
+    "pageDescription": "Wastes Generated by the normal activities of Staff Accommodations & Residential complexes. Professional uniformed and trained drivers operate with efficiency, practicality and the courtesy expected by Camp Boss & Residential Security Staff. We provide regular safety meetings for our people and stress the importance of having good relations with every Staff Accommodations & residential Complexes we service.",
+    "highlights": [
+      "Staff accommodations & residential complexes",
+      "Uniformed, trained drivers & regular safety meetings",
+      "Courteous coordination with Camp Boss & Security Staff"
+    ]
+  }
+]

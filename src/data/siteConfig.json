@@ -1,0 +1,117 @@
+{
+  "companyName": "AL NOURAS",
+  "companySubtitle": "WASTE COLLECTION & TRANSPORTING LLC",
+  "fullLegalName": "Al Nouras Waste Collection and Transporting LLC",
+  "location": "Dubai, United Arab Emirates",
+  "establishedYear": "1988",
+  "aboutDescription": "Al Nouras is a Dubai Municipality approved waste transporting Company. The Company offers an array of waste Management Services as well as Professional expertise and innovative solutions to all waste, including Hazardous waste management requirements. We provide safe, clean, environmentally sound waste collection and removal services. We help waste producers through the process of meeting the new requirements for pre-acceptance, which will enable us to continue to provide cost effective solutions for General Waste & Hazardous Waste disposal that will alleviate waste problems and provide peace of mind to customers.",
+  "servicesIntro": "We provide safe, clean, environmentally sound waste collection and removal services. We help waste producers through the process of meeting the new requirements for pre-acceptance, which will enable us to continue to provide cost effective solutions for General Waste & Hazardous Waste disposal that will alleviate waste problems and provide peace of mind to customers.",
+  "aboutExtended": {
+    "intro": "Al Nouras Waste Collection & Transporting LLC, ISO Certified and established in 1988, provides safe, clean, and dependable waste collection and recycling solutions across Dubai.",
+    "body": "Our waste management division offers a variety of permanent and temporary services to more than 1,500 business units and as many residential complexes across Dubai. The company actively pursues projects and initiatives that benefit the waste management sector, society, and most importantly, the environment.",
+    "technology": "Al Nouras offers creative solutions that utilize the latest available technology for clean, efficient, and safe services—deploying a variety of trolleys, containers, skips, and compactors with specialized waste disposal equipment across Commercial, Industrial, Residential, Medical, Pharmaceutical, and Hazardous waste streams."
+  },
+  "aboutStats": [
+    {
+      "value": "1988",
+      "label": "Established in Dubai"
+    },
+    {
+      "value": "1,500+",
+      "label": "Business Units Served"
+    },
+    {
+      "value": "1,500+",
+      "label": "Residential Complexes"
+    },
+    {
+      "value": "ISO",
+      "label": "Certified & DM Approved"
+    }
+  ],
+  "heroSlides": [
+    {
+      "id": "slide-1",
+      "eyebrow": "Waste Collection • Dubai, UAE",
+      "headline": "From Everyday Collection, To Environmental Protection.",
+      "description": "Think Green. Think Al-Nouras. Reliable Dubai Municipality approved waste collection and transportation solutions across Dubai.",
+      "primaryCta": {
+        "label": "Work with Us",
+        "to": "/contact"
+      },
+      "secondaryCta": {
+        "label": "Explore Our Services",
+        "to": "/services"
+      },
+      "image": "/images/home1.jpg",
+      "imageAlt": "Modern Al Nouras style white and navy commercial waste compactor truck in Dubai"
+    },
+    {
+      "id": "slide-2",
+      "eyebrow": "Transporting • Reduce, Reuse, Recycle",
+      "headline": "Moving Waste. Protecting Our Environment.",
+      "description": "It's Easy Being Green — Reduce, Reuse, Recycle. Safe, efficient and environmentally responsible waste transportation solutions.",
+      "primaryCta": {
+        "label": "Contact Us",
+        "to": "/contact"
+      },
+      "secondaryCta": {
+        "label": "Discover More",
+        "to": "/about"
+      },
+      "image": "/images/home2.jpg",
+      "imageAlt": "Hydraulic skip loader truck lifting a steel waste skip container at a commercial facility"
+    },
+    {
+      "id": "slide-3",
+      "eyebrow": "Al Nouras Waste Collection & Transporting LLC",
+      "headline": "Your Trusted Partner in Waste Transportation.",
+      "description": "Supporting businesses, communities and industries with dependable general and hazardous waste management services.",
+      "primaryCta": {
+        "label": "Request a Quote",
+        "to": "/contact"
+      },
+      "secondaryCta": {
+        "label": "View Equipments",
+        "to": "/equipments"
+      },
+      "image": "/images/home3.jpg",
+      "imageAlt": "Fleet of commercial waste roll-off hook loader trucks at a modern Dubai depot"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "dm-approved",
+      "title": "Dubai Municipality Approved",
+      "subtitle": "Licensed and compliant waste transporting operations across Dubai.",
+      "icon": "BadgeCheck"
+    },
+    {
+      "id": "pro-transport",
+      "title": "Professional Waste Transportation",
+      "subtitle": "Uniformed, trained personnel with dependable scheduled and on-call service.",
+      "icon": "Truck"
+    },
+    {
+      "id": "general-haz",
+      "title": "General & Hazardous Waste Solutions",
+      "subtitle": "Pre-acceptance guidance and end-to-end disposal coordination.",
+      "icon": "ShieldCheck"
+    },
+    {
+      "id": "env-responsible",
+      "title": "Environmentally Responsible Services",
+      "subtitle": "Focused on safe handling, recycling, and clean disposal practices.",
+      "icon": "Leaf"
+    }
+  ],
+  "contactPlaceholders": {
+    "phone": "+9714 333171/3338339/3336622/3331606",
+    "phoneHref": "tel:+97143338339",
+    "whatsapp": "tel:+971504945584",
+    "email": "info@alnouras.com",
+    "emailHref": "mailto:info@alnouras.com",
+    "address": "Al manama street 612c - Ras Al Khor Ind. First - UAE",
+    "hours": "Monday – Saturday: 8:00 AM – 6:00 PM"
+  }
+}

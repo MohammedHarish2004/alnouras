@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cert-1",
+    "title": "Certificate 01",
+    "image": "/images/certi1.jpg",
+    "placeholder": "Replace with Certificate 01 (/images/cert-1.jpg)"
+  },
+  {
+    "id": "cert-2",
+    "title": "Certificate 02",
+    "image": "/images/certi2.jpg",
+    "placeholder": "Replace with Certificate 02 (/images/cert-2.jpg)"
+  },
+  {
+    "id": "cert-3",
+    "title": "Certificate 03",
+    "image": "/images/certi3.jpg",
+    "placeholder": "Replace with Certificate 03 (/images/cert-3.jpg)"
+  },
+  {
+    "id": "cert-4",
+    "title": "Certificate 04",
+    "image": "/images/certi4.jpg",
+    "placeholder": "Replace with Certificate 04 (/images/cert-4.jpg)"
+  },
+  {
+    "id": "cert-5",
+    "title": "Certificate 05",
+    "image": "/images/certi5.jpg",
+    "placeholder": "Replace with Certificate 05 (/images/cert-5.jpg)"
+  },
+  {
+    "id": "cert-6",
+    "title": "Certificate 06",
+    "image": "/images/certi6.jpg",
+    "placeholder": "Replace with Certificate 06 (/images/cert-6.jpg)"
+  },
+  {
+    "id": "cert-7",
+    "title": "Certificate 07",
+    "image": "/images/certi7.jpg",
+    "placeholder": "Replace with Certificate 07 (/images/cert-7.jpg)"
+  },
+  {
+    "id": "cert-8",
+    "title": "Certificate 08",
+    "image": "/images/certi8.jpg",
+    "placeholder": "Replace with Certificate 08 (/images/cert-8.jpg)"
+  },
+  {
+    "id": "cert-9",
+    "title": "Certificate 09",
+    "image": "/images/certi9.jpg",
+    "placeholder": "Replace with Certificate 09 (/images/cert-9.jpg)"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "plastic-bins",
+    "name": "Plastic Bins",
+    "capacity": "60 to 240 Litres",
+    "category": "Bins & Trolleys",
+    "image": "/images/equip1.jpg",
+    "imageAlt": "Commercial plastic waste collection bins serviced by rear-loading collection truck",
+    "description": "Durable wheeled plastic waste bins available in 60 to 240 litre capacities for commercial premises, offices, and residential complexes."
+  },
+  {
+    "id": "trolleys",
+    "name": "Trolleys",
+    "capacity": "1.1 Cu.M to 2.5 Cu.M",
+    "category": "Bins & Trolleys",
+    "image": "/images/equip2.jpg",
+    "imageAlt": "Galvanized waste trolleys and collection fleet at logistics facility",
+    "description": "Heavy-duty galvanized waste trolleys ranging from 1.1 Cu.M to 2.5 Cu.M for high-volume residential, hospitality, and commercial collection."
+  },
+  {
+    "id": "compactor-skips",
+    "name": "Compactor Skips",
+    "capacity": "05 Cu.M.",
+    "category": "Skips & Containers",
+    "image": "/images/equip3.jpg",
+    "imageAlt": "Skip loader truck lifting a heavy-duty steel compactor skip",
+    "description": "05 Cu.M. steel compactor skips engineered for efficient on-site waste containment and scheduled skip-loader collection."
+  },
+  {
+    "id": "open-skips",
+    "name": "Open Skips",
+    "capacity": "10 Cu.M To 14 Cu.M",
+    "category": "Skips & Containers",
+    "image": "/images/equip4.jpg",
+    "imageAlt": "Heavy-duty steel open waste skips staged at depot",
+    "description": "Open-top steel skips from 10 Cu.M to 14 Cu.M suited for construction, demolition, landscaping, and bulk industrial waste."
+  },
+  {
+    "id": "open-containers",
+    "name": "Open Containers",
+    "capacity": "10 Cu.M To 26 Cu.M.",
+    "category": "Skips & Containers",
+    "image": "/images/equip5.jpg",
+    "imageAlt": "Roll-on/off hook loader truck with large steel open container",
+    "description": "High-capacity roll-on/off open containers spanning 10 Cu.M to 26 Cu.M. for factories, warehouses, and large-scale site clearance."
+  },
+  {
+    "id": "portable-compactor",
+    "name": "Portable Compactor",
+    "capacity": "Static & Portable Compactors",
+    "category": "Compactors",
+    "image": "/images/equip6.jpg",
+    "imageAlt": "Waste compaction unit and heavy-duty transport vehicle",
+    "description": "Static and portable waste compactors designed to reduce waste volume on-site for shopping malls, hotels, and high-output commercial facilities."
+  }
+]
