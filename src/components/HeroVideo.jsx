@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import heroVideoFile from '../assets/hero.mp4';
 import siteConfig from '../data/siteConfig.json';
+import brochure from '../assets/Al_Nouras_Brochure.pdf';
 
 const EASE_OUT = [0.25, 0.1, 0.25, 1];
 
@@ -21,7 +22,6 @@ export default function HeroVideo() {
         loop
         playsInline
         preload="auto"
-        poster={heroVideo.poster}
         className="absolute inset-0 h-full w-full object-cover"
       >
         <source src={heroVideoFile} type="video/mp4" />
@@ -66,12 +66,13 @@ export default function HeroVideo() {
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
 
-            <Link
-              to={heroVideo.secondaryCta.to}
+            <a
+              href={brochure}
+              download="Al_Nouras_Brochure.pdf"
               className="inline-flex items-center gap-2 rounded-xl border border-white/60 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-xs transition-colors hover:bg-white hover:text-[#0B1D36]"
             >
-              {heroVideo.secondaryCta.label}
-            </Link>
+              View Brochure
+            </a>
           </div>
         </motion.div>
       </div>

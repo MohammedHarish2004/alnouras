@@ -51,13 +51,6 @@
     }
   ],
   "heroVideo": {
-    "src": "/videos/hero.mp4",
-    "poster": "/images/home1.jpg",
-    "fallbackImages": [
-      "/images/home1.jpg",
-      "/images/home2.jpg",
-      "/images/home3.jpg"
-    ],
     "eyebrow": "Cleaner Cities • Stronger Communities • A Brighter Tomorrow",
     "headline": "Leading Waste Management Partner in Dubai.",
     "description": "Reliable. Efficient. Environmentally Responsible. Over 30 years of Dubai Municipality approved and ISO certified waste collection & transportation with 70+ vehicles and 24/7 support.",
