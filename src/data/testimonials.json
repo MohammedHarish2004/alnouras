@@ -1,0 +1,37 @@
+[
+  {
+    "id": "client-1",
+    "name": "Sharan Srn",
+    "role": "Customer",
+    "rating": 5,
+    "quote": "We’ve been using their services for the past 3 years and have had a great experience. While there are some delays, they’re pretty minimal compared to others I’ve tried. The manager has always been super helpful and available on call whenever needed, taking our feedback into account and making sure everything runs smoothly. "
+  },
+  {
+    "id": "client-2",
+    "name": "Daylight motors",
+    "role": "Customer",
+    "rating": 4,
+    "quote": "Honestly , one of the best companies in waste management field , delays tend to happen once a year or so however in comparison with other service providers they are much better in terms collection timings. Additionally they have strict payment terms."
+  },
+  {
+    "id": "client-3",
+    "name": "Tanweer Khair",
+    "role": "Customer",
+    "rating": 5,
+    "quote": "Very prompt service and on time mostly. We also found their rates to be much lower than the competitors, as we considered more than 4 service providers. Definitely recommend them if you're looking for good service at a better price in Dubai!"
+  },
+  {
+    "id": "client-4",
+    "name": "Nishant K",
+    "role": "Residential & Staff Complex, Dubai",
+    "rating": 5,
+    "quote": "WHAT A STYLE WHAT A WAOW FULL MASALA YELLOW. TERRIFIC."
+  },
+  {
+    "id": "client-5",
+    "name": "Khaled Ragheb",
+    "role": "Customer",
+    "rating": 5,
+    "quote": "Always keeping the neighborhood clean 🙏🏻"
+  }
+]

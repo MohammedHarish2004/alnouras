@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ChevronLeft, ChevronRight, Expand, X } from 'lucide-react';
+import ImageWithSkeleton from './ImageWithSkeleton';
 import { StaggerContainer, StaggerItem } from './Motion';
 
 export default function GalleryGrid({ items }) {
@@ -40,7 +41,7 @@ export default function GalleryGrid({ items }) {
   return (
     <>
       <StaggerContainer
-        staggerDelay={0.07}
+        staggerDelay={0.12}
         className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3"
       >
         {items.map((item, idx) => (
@@ -52,10 +53,9 @@ export default function GalleryGrid({ items }) {
               className="group relative block w-full overflow-hidden rounded-2xl border border-slate-200 bg-[#F4F6F9] transition-all duration-200 hover:border-[#315B9A] hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#315B9A]"
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden">
-                <img
+                <ImageWithSkeleton
                   src={item.image}
                   alt={item.alt || `Al Nouras gallery image ${idx + 1}`}
-                  loading="lazy"
                   className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 flex items-center justify-center bg-[#0B1D36]/0 transition-colors duration-300 group-hover:bg-[#0B1D36]/30">
@@ -76,7 +76,7 @@ export default function GalleryGrid({ items }) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.2 }}
+            transition={{ duration: 0.32 }}
             className="fixed inset-0 z-50 flex items-center justify-center bg-[#0B1D36]/92 p-4 backdrop-blur-xs"
             role="dialog"
             aria-modal="true"
@@ -87,7 +87,7 @@ export default function GalleryGrid({ items }) {
               initial={{ opacity: 0, scale: 0.96, y: 12 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.96, y: 12 }}
-              transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
+              transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
               className="relative w-full max-w-5xl overflow-hidden rounded-2xl bg-black shadow-2xl"
               onClick={(e) => e.stopPropagation()}
             >

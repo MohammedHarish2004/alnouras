@@ -98,7 +98,7 @@ export default function ContactForm({ defaultService = '' }) {
         <button
           type="button"
           onClick={() => setSubmittedData(null)}
-          className="mt-6 inline-flex items-center justify-center rounded-xl bg-[#0B1D36] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#315B9A]"
+          className="mt-6 inline-flex items-center justify-center rounded-xl bg-[#C8232C] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#A31B22]"
         >
           Submit Another Enquiry
         </button>
@@ -260,7 +260,7 @@ export default function ContactForm({ defaultService = '' }) {
         </p>
         <button
           type="submit"
-          className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#0B1D36] px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#315B9A] sm:w-auto"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#C8232C] px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#A31B22] sm:w-auto"
         >
           Send Enquiry
           <Send className="h-4 w-4" aria-hidden="true" />

@@ -3,6 +3,8 @@ import { Link, useLocation } from 'react-router-dom';
 import { ArrowRight, Check, ImagePlus } from 'lucide-react';
 import PageBanner from '../components/PageBanner';
 import CTASection from '../components/CTASection';
+import ImageWithSkeleton from '../components/ImageWithSkeleton';
+import ServiceProcess from '../components/ServiceProcess';
 import { FadeUp } from '../components/Motion';
 import SEO from '../components/SEO';
 import services from '../data/services.json';
@@ -69,10 +71,9 @@ export default function Services() {
                       >
                         {service.pageImage ? (
                           <div className="aspect-[4/3] w-full overflow-hidden rounded-xl border border-slate-200 bg-white">
-                            <img
+                            <ImageWithSkeleton
                               src={service.pageImage}
                               alt={service.imageAlt}
-                              loading="lazy"
                               className="h-full w-full object-cover"
                             />
                           </div>
@@ -139,7 +140,7 @@ export default function Services() {
                         <div className="mt-8 border-t border-slate-100 pt-6">
                           <Link
                             to={`/contact?service=${encodeURIComponent(service.title)}`}
-                            className="inline-flex items-center gap-2 rounded-xl bg-[#0B1D36] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#315B9A]"
+                            className="inline-flex items-center gap-2 rounded-xl bg-[#C8232C] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#A31B22]"
                           >
                             Enquire About This Service
                             <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -152,14 +153,14 @@ export default function Services() {
               );
             })}
           </div>
+
+          <div className="mt-16 rounded-2xl border border-slate-200 bg-[#F4F6F9] p-6 sm:p-10">
+            <ServiceProcess />
+          </div>
         </div>
       </section>
 
-      <CTASection
-        heading="Ready to Schedule Your Waste Collection?"
-        description="Speak with our team about service frequency, pre-acceptance documentation, and container options tailored to your facility."
-        buttonLabel="Request a Quote"
-      />
+      <CTASection />
     </div>
   );
 }

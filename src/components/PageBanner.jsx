@@ -1,22 +1,24 @@
 import { Link } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
+import dubaiBg from '../assets/dubai.jpg';
 import { FadeUp } from './Motion';
 
 export default function PageBanner({ eyebrow, title, description, breadcrumb }) {
   return (
     <section className="relative overflow-hidden bg-[#0B1D36] text-white">
-      {/* Subtle architectural grid lines */}
+      <img
+        src={dubaiBg}
+        alt=""
+        aria-hidden="true"
+        decoding="async"
+        className="absolute inset-0 h-full w-full object-cover"
+      />
       <div
-        className="pointer-events-none absolute inset-0 opacity-10"
-        style={{
-          backgroundImage:
-            'linear-gradient(to right, rgba(255,255,255,0.2) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.2) 1px, transparent 1px)',
-          backgroundSize: '48px 48px',
-        }}
+        className="absolute inset-0 bg-gradient-to-r from-[#0B1D36]/90 via-[#0B1D36]/70 to-[#0B1D36]/45"
         aria-hidden="true"
       />
-      <div className="relative mx-auto container px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
-        <FadeUp immediate y={18} duration={0.5}>
+      <div className="relative z-10 mx-auto container px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+        <FadeUp immediate y={20} duration={0.8}>
           {/* Breadcrumb */}
           <nav aria-label="Breadcrumb" className="mb-4 flex items-center gap-1.5 text-xs font-medium text-slate-300">
             <Link to="/" className="transition-colors hover:text-white">
@@ -27,7 +29,7 @@ export default function PageBanner({ eyebrow, title, description, breadcrumb }) 
           </nav>
 
           {eyebrow && (
-            <p className="text-xs font-bold tracking-[0.14em] text-[#7DA6E0] uppercase">
+            <p className="text-xs font-bold tracking-[0.14em] text-[#F87171] uppercase">
               {eyebrow}
             </p>
           )}
@@ -35,7 +37,7 @@ export default function PageBanner({ eyebrow, title, description, breadcrumb }) 
             {title}
           </h1>
           {description && (
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
               {description}
             </p>
           )}

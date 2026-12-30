@@ -27,7 +27,7 @@ export default function WhatsAppButton() {
       animate={{ opacity: 1, scale: 1, y: 0 }}
       whileHover={{ scale: 1.06 }}
       whileTap={{ scale: 0.96 }}
-      transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+      transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
       className="group fixed right-5 bottom-5 z-40 flex items-center gap-2.5 rounded-full bg-[#25D366] p-3.5 text-white shadow-lg transition-colors hover:bg-[#1EBE5D] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2 sm:right-6 sm:bottom-6 sm:px-4 sm:py-3"
     >
       <WhatsAppIcon className="h-6 w-6 shrink-0" />

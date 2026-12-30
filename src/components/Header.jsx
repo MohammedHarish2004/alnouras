@@ -5,11 +5,11 @@ import logo from '../assets/logo.png';
 
 const NAV_LINKS = [
   { label: 'Home', to: '/' },
-  { label: 'About', to: '/about' },
+  { label: 'Who Are We', to: '/about' },
   { label: 'Services', to: '/services' },
-  { label: 'Equipments', to: '/equipments' },
+  { label: 'Our Equipments', to: '/equipments' },
   { label: 'Gallery', to: '/gallery' },
-  { label: 'Contact', to: '/contact' },
+  { label: 'Contact Us', to: '/contact' },
 ];
 
 export default function Header() {
@@ -41,7 +41,7 @@ export default function Header() {
           <img
             src={logo}
             alt="Al Nouras Waste Collection & Transporting LLC"
-            className="h-11 w-auto object-contain sm:h-12 lg:h-14"
+            className="h-14 w-auto object-contain sm:h-12 lg:h-20"
           />
         </Link>
 
@@ -67,13 +67,14 @@ export default function Header() {
 
         {/* Desktop CTA + Mobile Hamburger */}
         <div className="flex items-center gap-3">
-          <Link
-            to="/contact"
-            className="hidden items-center gap-2 rounded-xl bg-[#0B1D36] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#315B9A] sm:inline-flex"
+          <a
+            href="tel:+97143331606"
+
+            className="hidden items-center gap-2 rounded-xl bg-[#C8232C] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#A31B22] sm:inline-flex"
           >
             Request a Quote
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
+          </a>
 
           <button
             type="button"
@@ -111,13 +112,13 @@ export default function Header() {
               </NavLink>
             ))}
             <div className="pt-2">
-              <Link
-                to="/contact"
-                className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#315B9A] px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#0B1D36]"
+              <a
+                href="tel:+97143331606"
+                className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#C8232C] px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#A31B22]"
               >
                 Request a Quote
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
+              </a>
             </div>
           </nav>
         </div>

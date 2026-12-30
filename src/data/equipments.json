@@ -1,56 +1,79 @@
 [
   {
-    "id": "plastic-bins",
-    "name": "Plastic Bins",
-    "capacity": "60 to 240 Litres",
-    "category": "Bins & Trolleys",
-    "image": "/images/equip1.jpg",
-    "imageAlt": "Commercial plastic waste collection bins serviced by rear-loading collection truck",
-    "description": "Durable wheeled plastic waste bins available in 60 to 240 litre capacities for commercial premises, offices, and residential complexes."
+    "id": "renault-rear-compactor",
+    "name": "Renault Rear-Loader Compactor Truck",
+    "capacity": "3-Axle Heavy-Duty Compactor",
+    "dimensions": "Renault Trucks Chassis • Hydraulic Rear Loader",
+    "category": "Compactor Trucks",
+    "image": "/images/veh1.jpg",
+    "imageAlt": "Al Nouras Renault Trucks 3-axle rear-loading waste compactor truck in Dubai",
+    "description": "High-capacity Renault rear-loading waste compactor truck engineered for scheduled commercial, municipal, and residential waste collection across Dubai.",
+    "features": ["High Compaction Ratio", "Dual Rear Axles", "GPS-Tracked Route Fleet"]
   },
   {
-    "id": "trolleys",
-    "name": "Trolleys",
-    "capacity": "1.1 Cu.M to 2.5 Cu.M",
-    "category": "Bins & Trolleys",
-    "image": "/images/equip2.jpg",
-    "imageAlt": "Galvanized waste trolleys and collection fleet at logistics facility",
-    "description": "Heavy-duty galvanized waste trolleys ranging from 1.1 Cu.M to 2.5 Cu.M for high-volume residential, hospitality, and commercial collection."
+    "id": "daewoo-navy-compactor",
+    "name": "Daewoo Rear-Loader Compactor Truck",
+    "capacity": "3-Axle Navy Compactor Unit",
+    "dimensions": "Reinforced Hydraulic Rear Hopper • Chevron Safety Trim",
+    "category": "Compactor Trucks",
+    "image": "/images/veh7.jpg",
+    "imageAlt": "Al Nouras Daewoo rear-loading compactor truck with deep navy blue hydraulic hopper",
+    "description": "Heavy-duty 3-axle compactor truck featuring a reinforced deep navy hydraulic rear compaction hopper built for dense commercial and industrial waste.",
+    "features": ["Reinforced Compactor Body", "High Payload Capacity", "100% Regular Maintenance"]
   },
   {
-    "id": "compactor-skips",
-    "name": "Compactor Skips",
-    "capacity": "05 Cu.M.",
-    "category": "Skips & Containers",
-    "image": "/images/equip3.jpg",
-    "imageAlt": "Skip loader truck lifting a heavy-duty steel compactor skip",
-    "description": "05 Cu.M. steel compactor skips engineered for efficient on-site waste containment and scheduled skip-loader collection."
+    "id": "daewoo-4034-skip-hauler",
+    "name": "Daewoo 4034 Skip Loader with Container",
+    "capacity": "Loaded Skip Hauler Unit",
+    "dimensions": "Daewoo 4034 Chassis • Steel Skip Transport",
+    "category": "Skip Loaders",
+    "image": "/images/veh5.jpg",
+    "imageAlt": "Al Nouras Daewoo 4034 skip loader truck transporting a yellow steel waste skip container",
+    "description": "Daewoo 4034 heavy-duty skip loader carrying an Al Nouras steel skip container, delivering safe haulage for construction and industrial waste.",
+    "features": ["Heavy-Gauge Skip Deck", "Rapid Container Exchange", "24/7 Dispatch Ready"]
   },
   {
-    "id": "open-skips",
-    "name": "Open Skips",
-    "capacity": "10 Cu.M To 14 Cu.M",
-    "category": "Skips & Containers",
-    "image": "/images/equip4.jpg",
-    "imageAlt": "Heavy-duty steel open waste skips staged at depot",
-    "description": "Open-top steel skips from 10 Cu.M to 14 Cu.M suited for construction, demolition, landscaping, and bulk industrial waste."
+    "id": "tata-prima-commercial-skip",
+    "name": "TATA Prima 4040.T Commercial Skip Loader",
+    "capacity": "Twin-Arm Hydraulic Skip Hoist",
+    "dimensions": "TATA Prima 4040.T • Urban & Industrial Access",
+    "category": "Skip Loaders",
+    "image": "/images/veh4.jpg",
+    "imageAlt": "Al Nouras TATA Prima 4040.T skip loader parked curbside in Dubai",
+    "description": "Dedicated TATA Prima 4040.T skip-loading vehicle configured for tight urban access, workshop yards, and scheduled commercial container swaps.",
+    "features": ["Precision Hydraulic Arms", "Agile Urban Maneuvering", "Dubai-Wide Coverage"]
   },
   {
-    "id": "open-containers",
-    "name": "Open Containers",
-    "capacity": "10 Cu.M To 26 Cu.M.",
-    "category": "Skips & Containers",
-    "image": "/images/equip5.jpg",
-    "imageAlt": "Roll-on/off hook loader truck with large steel open container",
-    "description": "High-capacity roll-on/off open containers spanning 10 Cu.M to 26 Cu.M. for factories, warehouses, and large-scale site clearance."
+    "id": "sitrak-c7-440-skip",
+    "name": "SITRAK C7 440 Skip Loader Truck",
+    "capacity": "Heavy-Duty Chain-Lift Skip Loader",
+    "dimensions": "SITRAK C7 440 • Dual Hydraulic Hoist & Roof Beacons",
+    "category": "Skip Loaders",
+    "image": "/images/veh2.jpg",
+    "imageAlt": "SITRAK C7 440 3-axle heavy-duty navy hydraulic skip loader truck",
+    "description": "Heavy-duty SITRAK C7 440 3-axle hydraulic skip loader equipped with dual-arm hoist chains for rapid placement and transport of industrial and C&D skips.",
+    "features": ["High-Power C7 440 Engine", "Heavy-Duty Lift Chains", "Full Safety Beacon Kit"]
   },
   {
-    "id": "portable-compactor",
-    "name": "Portable Compactor",
-    "capacity": "Static & Portable Compactors",
-    "category": "Compactors",
-    "image": "/images/equip6.jpg",
-    "imageAlt": "Waste compaction unit and heavy-duty transport vehicle",
-    "description": "Static and portable waste compactors designed to reduce waste volume on-site for shopping malls, hotels, and high-output commercial facilities."
+    "id": "tata-prima-heavy-skip",
+    "name": "TATA Prima 4040.T Heavy Skip Loader",
+    "capacity": "3-Axle Construction Skip Hoist",
+    "dimensions": "TATA Prima 4040.T • Multi-Site Project Fleet",
+    "category": "Skip Loaders",
+    "image": "/images/veh3.jpg",
+    "imageAlt": "Al Nouras TATA Prima 4040.T skip loader truck outside corporate building",
+    "description": "Versatile 3-axle TATA Prima skip loader built for reliable daily skip placement and collection across construction, commercial, and industrial sites.",
+    "features": ["3-Axle Stability", "Project Site Ready", "Low-Emission Performance"]
+  },
+  {
+    "id": "renault-route-compactor",
+    "name": "Renault Commercial Compactor Unit",
+    "capacity": "High-Efficiency Route Compactor",
+    "dimensions": "Renault Trucks • Scheduled Commercial & Camp Routes",
+    "category": "Compactor Trucks",
+    "image": "/images/veh6.jpg",
+    "imageAlt": "Al Nouras Renault Trucks rear-loader compactor on Dubai service road",
+    "description": "Road-ready Renault rear-loader compactor serving high-volume commercial complexes, staff accommodations, and industrial zones across Dubai.",
+    "features": ["Fuel-Efficient Drivetrain", "Low Noise Operation", "Uniformed Crew Operated"]
   }
 ]

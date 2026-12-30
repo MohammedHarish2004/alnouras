@@ -4,31 +4,72 @@
   "fullLegalName": "Al Nouras Waste Collection and Transporting LLC",
   "location": "Dubai, United Arab Emirates",
   "establishedYear": "1988",
-  "aboutDescription": "Al Nouras is a Dubai Municipality approved waste transporting Company. The Company offers an array of waste Management Services as well as Professional expertise and innovative solutions to all waste, including Hazardous waste management requirements. We provide safe, clean, environmentally sound waste collection and removal services. We help waste producers through the process of meeting the new requirements for pre-acceptance, which will enable us to continue to provide cost effective solutions for General Waste & Hazardous Waste disposal that will alleviate waste problems and provide peace of mind to customers.",
-  "servicesIntro": "We provide safe, clean, environmentally sound waste collection and removal services. We help waste producers through the process of meeting the new requirements for pre-acceptance, which will enable us to continue to provide cost effective solutions for General Waste & Hazardous Waste disposal that will alleviate waste problems and provide peace of mind to customers.",
+  "motto": "Cleaner Cities • Stronger Communities • A Brighter Tomorrow",
+  "tagline": "Building a Cleaner Dubai",
+  "aboutDescription": "For over 30 years, Al Nouras Waste Collection & Transporting L.L.C has been a trusted Dubai Municipality approved waste transporting partner in Dubai. We offer an array of safe, clean, efficient and environmentally responsible waste management solutions across construction, commercial, industrial, medical, pharmaceutical, hazardous and residential sectors—supporting waste producers with pre-acceptance compliance and cost-effective disposal for complete peace of mind.",
+  "servicesIntro": "Comprehensive waste management solutions for a cleaner, healthier and more sustainable Dubai. We provide safe, clean, environmentally sound waste collection and removal services and guide waste producers through Dubai Municipality pre-acceptance requirements for General, Medical, Pharmaceutical & Hazardous Waste disposal.",
   "aboutExtended": {
-    "intro": "Al Nouras Waste Collection & Transporting LLC, ISO Certified and established in 1988, provides safe, clean, and dependable waste collection and recycling solutions across Dubai.",
-    "body": "Our waste management division offers a variety of permanent and temporary services to more than 1,500 business units and as many residential complexes across Dubai. The company actively pursues projects and initiatives that benefit the waste management sector, society, and most importantly, the environment.",
-    "technology": "Al Nouras offers creative solutions that utilize the latest available technology for clean, efficient, and safe services—deploying a variety of trolleys, containers, skips, and compactors with specialized waste disposal equipment across Commercial, Industrial, Residential, Medical, Pharmaceutical, and Hazardous waste streams."
+    "intro": "For over three decades (established in 1988, ISO Certified), Al Nouras Waste Collection & Transporting L.L.C has been a trusted partner in Dubai's growth—delivering reliable, efficient and environmentally responsible waste management solutions.",
+    "body": "Backed by 70+ GPS-tracked vehicles and 200+ dedicated staff members, we serve more than 1,500 business units and as many residential complexes across Dubai with 24/7 operational support and a Price Match Guarantee.",
+    "technology": "Using modern compactor trucks, skip loaders, trailers, trolleys (140L to 2 CBM), skips (5 CBM to 20 CBM), and 18 CBM portable compactors, we support construction, commercial, industrial, residential, medical, pharmaceutical and hazardous waste streams.",
+    "quote": "Supporting a Cleaner, Greener Dubai for Generations"
   },
   "aboutStats": [
     {
-      "value": "1988",
-      "label": "Established in Dubai"
+      "value": "30+",
+      "label": "Years of Experience"
     },
     {
-      "value": "1,500+",
-      "label": "Business Units Served"
+      "value": "70+",
+      "label": "Modern Vehicles"
     },
     {
-      "value": "1,500+",
-      "label": "Residential Complexes"
+      "value": "200+",
+      "label": "Staff Members"
     },
     {
-      "value": "ISO",
-      "label": "Certified & DM Approved"
+      "value": "24/7",
+      "label": "Operational Support"
     }
   ],
+  "aboutSecondaryStats": [
+    {
+      "value": "30+",
+      "label": "Years of Trusted Service"
+    },
+    {
+      "value": "70+",
+      "label": "Vehicles Across Dubai"
+    },
+    {
+      "value": "200+",
+      "label": "Dedicated Staff Members"
+    },
+    {
+      "value": "1,500+",
+      "label": "Business & Residential Sites"
+    }
+  ],
+  "heroVideo": {
+    "src": "/videos/hero.mp4",
+    "poster": "/images/home1.jpg",
+    "fallbackImages": [
+      "/images/home1.jpg",
+      "/images/home2.jpg",
+      "/images/home3.jpg"
+    ],
+    "eyebrow": "Cleaner Cities • Stronger Communities • A Brighter Tomorrow",
+    "headline": "Leading Waste Management Partner in Dubai.",
+    "description": "Reliable. Efficient. Environmentally Responsible. Over 30 years of Dubai Municipality approved and ISO certified waste collection & transportation with 70+ vehicles and 24/7 support.",
+    "primaryCta": {
+      "label": "Let's Get Started",
+      "to": "/contact"
+    },
+    "secondaryCta": {
+      "label": "Explore Services",
+      "to": "/services"
+    }
+  },
   "heroSlides": [
     {
       "id": "slide-1",
@@ -44,7 +85,7 @@
         "to": "/services"
       },
       "image": "/images/home1.jpg",
-      "imageAlt": "Modern Al Nouras style white and navy commercial waste compactor truck in Dubai"
+      "imageAlt": "Modern Al Nouras commercial waste compactor truck in Dubai"
     },
     {
       "id": "slide-2",
@@ -60,7 +101,7 @@
         "to": "/about"
       },
       "image": "/images/home2.jpg",
-      "imageAlt": "Hydraulic skip loader truck lifting a steel waste skip container at a commercial facility"
+      "imageAlt": "Al Nouras skip loader truck lifting a waste container at a commercial facility"
     },
     {
       "id": "slide-3",
@@ -76,7 +117,92 @@
         "to": "/equipments"
       },
       "image": "/images/home3.jpg",
-      "imageAlt": "Fleet of commercial waste roll-off hook loader trucks at a modern Dubai depot"
+      "imageAlt": "Al Nouras waste collection crew and compactor truck in Dubai"
+    }
+  ],
+  "serviceProcess": [
+    {
+      "step": "01",
+      "title": "Request Collection",
+      "description": "Contact our 24/7 coordination desk via call, WhatsApp, or online quotation form."
+    },
+    {
+      "step": "02",
+      "title": "Schedule & Plan",
+      "description": "We confirm container sizing, pre-acceptance compliance, and optimal route timing."
+    },
+    {
+      "step": "03",
+      "title": "Collection & Transportation",
+      "description": "GPS-tracked fleet and uniformed crews execute safe, on-time pickups across Dubai."
+    },
+    {
+      "step": "04",
+      "title": "Responsible Disposal",
+      "description": "Waste is sorted, recycled, or treated at Dubai Municipality approved facilities."
+    },
+    {
+      "step": "05",
+      "title": "Reporting & Support",
+      "description": "Ongoing compliance documentation, responsive account support, and clear reporting."
+    }
+  ],
+  "fleetHighlights": [
+    {
+      "id": "fleet-vehicles",
+      "title": "70+ Vehicles",
+      "subtitle": "Modern & well maintained across Dubai.",
+      "icon": "Truck"
+    },
+    {
+      "id": "fleet-maintenance",
+      "title": "100% Regular Maintenance",
+      "subtitle": "Ensuring safety and operational reliability.",
+      "icon": "ShieldCheck"
+    },
+    {
+      "id": "fleet-support",
+      "title": "24/7 Operational Support",
+      "subtitle": "Always ready when your project needs us.",
+      "icon": "BadgeCheck"
+    },
+    {
+      "id": "fleet-coverage",
+      "title": "Dubai-Wide Coverage",
+      "subtitle": "Strategically deployed across all areas of Dubai.",
+      "icon": "Leaf"
+    },
+    {
+      "id": "fleet-gps",
+      "title": "GPS Tracked Fleet",
+      "subtitle": "Real-time monitoring for dependable service.",
+      "icon": "Award"
+    },
+    {
+      "id": "fleet-emission",
+      "title": "Fuel Efficient & Low Emission",
+      "subtitle": "Supporting a cleaner and greener Dubai.",
+      "icon": "Leaf"
+    }
+  ],
+  "fleetCategories": [
+    {
+      "id": "compactor-trucks",
+      "name": "Compactor Trucks",
+      "image": "/images/hero-compactor-truck.jpg",
+      "description": "Efficient collection and transportation of municipal, commercial and industrial waste."
+    },
+    {
+      "id": "skip-loaders",
+      "name": "Skip Loaders",
+      "image": "/images/hero-skip-loader.jpg",
+      "description": "Flexible and reliable skip loading solutions for construction and general waste."
+    },
+    {
+      "id": "trailers",
+      "name": "Trailers",
+      "image": "/images/hero-fleet-depot.jpg",
+      "description": "High-capacity transportation for large and heavy waste containers."
     }
   ],
   "highlights": [
@@ -88,21 +214,21 @@
     },
     {
       "id": "pro-transport",
-      "title": "Professional Waste Transportation",
-      "subtitle": "Uniformed, trained personnel with dependable scheduled and on-call service.",
+      "title": "70+ GPS-Tracked Vehicles",
+      "subtitle": "100% regular maintenance with 24/7 operational support.",
       "icon": "Truck"
     },
     {
       "id": "general-haz",
       "title": "General & Hazardous Waste Solutions",
-      "subtitle": "Pre-acceptance guidance and end-to-end disposal coordination.",
+      "subtitle": "Pre-acceptance guidance and approved facility disposal.",
       "icon": "ShieldCheck"
     },
     {
-      "id": "env-responsible",
-      "title": "Environmentally Responsible Services",
-      "subtitle": "Focused on safe handling, recycling, and clean disposal practices.",
-      "icon": "Leaf"
+      "id": "price-match",
+      "title": "Price Match Guarantee",
+      "subtitle": "Best project value backed by 30+ years of trusted service.",
+      "icon": "Award"
     }
   ],
   "contactPlaceholders": {
@@ -112,6 +238,6 @@
     "email": "info@alnouras.com",
     "emailHref": "mailto:info@alnouras.com",
     "address": "Al manama street 612c - Ras Al Khor Ind. First - UAE",
-    "hours": "Monday – Saturday: 8:00 AM – 6:00 PM"
+    "hours": "24/7 Operational Support (Office: Mon–Sat, 8:00 AM – 6:00 PM)"
   }
 }

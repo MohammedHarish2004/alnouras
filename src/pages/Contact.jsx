@@ -2,6 +2,7 @@ import { useSearchParams } from 'react-router-dom';
 import { Clock, Mail, MapPin, Phone } from 'lucide-react';
 import PageBanner from '../components/PageBanner';
 import ContactForm from '../components/ContactForm';
+import CTASection from '../components/CTASection';
 import { FadeUp } from '../components/Motion';
 import SEO from '../components/SEO';
 import { WhatsAppIcon } from '../components/WhatsAppButton';
@@ -168,6 +169,8 @@ export default function Contact() {
           </FadeUp>
         </div>
       </section>
+
+      <CTASection />
     </div>
   );
 }

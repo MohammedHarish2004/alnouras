@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Mail, MapPin, Phone } from 'lucide-react';
-import logo from '../assets/logo.png';
+import wlogo from '../assets/wlogo.png';
 import { WhatsAppIcon } from './WhatsAppButton';
 import { getPhonePairs, getWhatsAppDetails } from '../utils/whatsapp';
 import services from '../data/services.json';
@@ -10,9 +10,9 @@ const CURRENT_YEAR = new Date().getFullYear();
 
 const QUICK_LINKS = [
   { label: 'Home', to: '/' },
-  { label: 'About Us', to: '/about' },
+  { label: 'Who Are We', to: '/about' },
   { label: 'Services', to: '/services' },
-  { label: 'Equipments', to: '/equipments' },
+  { label: 'Our Equipments', to: '/equipments' },
   { label: 'Gallery', to: '/gallery' },
   { label: 'Contact', to: '/contact' },
 ];
@@ -30,18 +30,18 @@ export default function Footer() {
           <div className="lg:col-span-4">
             <Link
               to="/"
-              className="inline-flex items-center focus:outline-none"
+              className="inline-flex items-center rounded-xl  focus:outline-none"
               aria-label="Al Nouras Waste Collection and Transporting LLC Home"
             >
               <img
-                src={logo}
+                src={wlogo}
                 alt="Al Nouras Waste Collection & Transporting LLC"
-                className="h-12 w-auto object-contain brightness-0 invert sm:h-14"
+                className="h-12 w-auto object-contain sm:h-20"
               />
             </Link>
 
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-slate-300">
-              Dubai Municipality approved waste transporting company delivering safe, clean, and environmentally sound waste collection and disposal solutions across Dubai, UAE.
+              Over 30 years of Dubai Municipality approved and ISO certified waste collection &amp; transporting across Dubai—powered by 70+ vehicles, 200+ staff, and 24/7 support.
             </p>
 
             {/* Social Placeholders */}
